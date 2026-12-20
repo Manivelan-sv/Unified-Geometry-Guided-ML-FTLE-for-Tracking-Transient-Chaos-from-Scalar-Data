@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "Unified Geometry-Guided Machine Learning for Finite-Time Lyapunov Exponents"
+message: "If you use this software in your research, please cite the article below."
+type: software
+authors:
+  - family-names: Manivelan
+    given-names: S. V.
+  - family-names: Velichko
+    given-names: Andrei
+  - family-names: Manimehan
+    given-names: I.
+repository-code: "https://github.com/Manivelan-sv/Unified-Geometry-Guided-ML-FTLE-for-Tracking-Transient-Chaos-from-Scalar-Data"
+doi: "10.5281/ZENODO.20415543"
+license: MIT
+keywords:
+  - finite-time Lyapunov exponent
+  - transient chaos
+  - geometry-guided machine learning
+  - Poincare occupancy grids
+  - nonlinear dynamics
+preferred-citation:
+  type: article
+  title: "Unified geometry-guided machine learning for finite-time Lyapunov exponents estimation from scalar data"
+  authors:
+    - family-names: Manivelan
+      given-names: S. V.
+    - family-names: Velichko
+      given-names: Andrei
+    - family-names: Manimehan
+      given-names: I.
+  journal: "Nonlinear Dynamics"
+  volume: 114
+  issue: 24
+  start: 1331
+  year: 2026
+  issn: "1573-269X"
+  doi: "10.1007/s11071-026-13252-7"
+  url: "https://doi.org/10.1007/s11071-026-13252-7"
